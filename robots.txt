@@ -29,3 +29,5 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://ilsanprinterrental.hp7.co.kr/sitemap.xml
+
+#DaumWebMasterTool:2464967e55f9914529d05e9459965a6b1a22ec08dcf3eaf42f2cad432e8781f6:eTPF54DGjhfRYhIYZmI2MQ==
